@@ -1,0 +1,313 @@
+/* Was having issues with the header*/
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+}
+
+/* APP WRAPPER */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* HEADER */
+header {
+  background-color: #dc4c3e;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* APP WRAPPER */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* HEADER */
+header {
+  background-color: #dc4c3e;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+  gap: 10px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  flex-basis: 250px;
+  flex-grow: 0;
+  flex-shrink: 1;
+  padding: 8px 12px;
+}
+
+.search-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+.searchbar {
+  background-color: transparent;
+  border: none;
+  color: #ffffff;
+  flex-grow: 1;
+}
+
+.searchbar::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.task-counter {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.icon:last-of-type {
+  margin-left: auto;
+}
+
+/* NAVIGATION */
+.sidebar {
+  background-color: #fefbf2;
+  width: 300px;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.content-wrapper {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: #000000;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  display: block;
+  object-fit: contain;
+}
+
+.nav-label {
+  flex-grow: 1;
+  margin-left: 8px;
+}
+
+.count {
+  color: #7e7d79;
+  font-size: 12px;
+  margin-left: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #ffffff;
+  min-width: 0;
+}
+
+.content-heading {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* FILTER BUTTONS */
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.filter-btn.active {
+  background-color: #dc4c3e;
+  color: white;
+  border-color: #dc4c3e;
+}
+
+.filter-btn:hover {
+  border-color: #dc4c3e;
+}
+
+/* TASK FORM */
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 15px 0;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.task-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background-color: #dc4c3e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+}
+
+.add-btn:hover {
+  background-color: #c5392f;
+}
+
+/* TASK LIST */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.task-item:hover {
+  background-color: #f9f9f9;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  cursor: pointer;
+  accent-color: #dc4c3e;
+  flex-shrink: 0;
+}
+
+.task-label {
+  flex-grow: 1;
+  cursor: pointer;
+  color: #000000;
+}
+
+.task-label.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  padding: 6px 12px;
+  background-color: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: auto;
+  font-size: 12px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.delete-btn:hover {
+  background-color: #f44336;
+  color: white;
+  border-color: #f44336;
+}
+
+/* EMPTY MESSAGE */
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+  font-style: italic;
+}
